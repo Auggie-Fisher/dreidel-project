@@ -6,8 +6,8 @@ from adafruit_hid.keyboard import Keyboard
 from adafruit_hid.keycode import Keycode
 
 pins = (
-    board.GP2, board.GP3, board.GP4, board.GP5,
-    board.GP6, board.GP7, board.GP8,
+    board.GP3, board.GP4, board.GP5, board.GP6,
+    board.GP7, board.GP8, board.GP9,
 )
 keys = (
     Keycode.A, Keycode.B, Keycode.C, Keycode.D,
